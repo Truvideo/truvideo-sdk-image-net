@@ -1,0 +1,11 @@
+framework module TruvideoImage {
+  umbrella header "TruvideoImage.h"
+  export *
+
+  module * { export * }
+}
+
+module TruvideoImage.Swift {
+  header "TruvideoImage-Swift.h"
+  requires objc
+}

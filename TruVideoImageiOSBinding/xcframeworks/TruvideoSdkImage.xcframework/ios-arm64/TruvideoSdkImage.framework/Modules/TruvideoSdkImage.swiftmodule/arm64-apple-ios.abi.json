@@ -1,0 +1,2991 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "shared",
+        "printedName": "shared",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "ImplementationOnly"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Metal",
+        "printedName": "Metal",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "MetalKit",
+        "printedName": "MetalKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvideoSdkImageEditorPreset",
+        "printedName": "TruvideoSdkImageEditorPreset",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(imageURL:outputFormat:outputURL:newSize:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageEditorPreset",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorPreset",
+                "usr": "s:16TruvideoSdkImage0abC12EditorPresetV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageOutputFormat",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                "hasDefaultArg": true,
+                "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16TruvideoSdkImage0abC12EditorPresetV8imageURL12outputFormat0hG07newSizeAC10Foundation0G0V_AA0abc6OutputI0OAJSgSo6CGSizeVSgtcfc",
+            "mangledName": "$s16TruvideoSdkImage0abC12EditorPresetV8imageURL12outputFormat0hG07newSizeAC10Foundation0G0V_AA0abc6OutputI0OAJSgSo6CGSizeVSgtcfc",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(image:outputFormat:outputURL:newSize:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageEditorPreset",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorPreset",
+                "usr": "s:16TruvideoSdkImage0abC12EditorPresetV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIImage",
+                "printedName": "UIKit.UIImage",
+                "usr": "c:objc(cs)UIImage"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageOutputFormat",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                "hasDefaultArg": true,
+                "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreFoundation.CGSize?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16TruvideoSdkImage0abC12EditorPresetV5image12outputFormat0G3URL7newSizeACSo7UIImageC_AA0abc6OutputH0O10Foundation0I0VSgSo6CGSizeVSgtcfc",
+            "mangledName": "$s16TruvideoSdkImage0abC12EditorPresetV5image12outputFormat0G3URL7newSizeACSo7UIImageC_AA0abc6OutputH0O10Foundation0I0VSgSo6CGSizeVSgtcfc",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16TruvideoSdkImage0abC12EditorPresetV",
+        "mangledName": "$s16TruvideoSdkImage0abC12EditorPresetV",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvideoSdkImageOutputFormat",
+        "printedName": "TruvideoSdkImageOutputFormat",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "png",
+            "printedName": "png",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageOutputFormat.Type) -> TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageOutputFormat",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                    "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageOutputFormat",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                        "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC12OutputFormatO3pngyA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC12OutputFormatO3pngyA2CmF",
+            "moduleName": "TruvideoSdkImage"
+          },
+          {
+            "kind": "Var",
+            "name": "jpg",
+            "printedName": "jpg",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageOutputFormat.Type) -> (Swift.Int) -> TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.Int) -> TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageOutputFormat",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                        "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(compressionQuality: Swift.Int)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Int",
+                            "printedName": "Swift.Int",
+                            "usr": "s:Si"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageOutputFormat",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageOutputFormat",
+                        "usr": "s:16TruvideoSdkImage0abC12OutputFormatO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC12OutputFormatO3jpgyACSi_tcACmF",
+            "mangledName": "$s16TruvideoSdkImage0abC12OutputFormatO3jpgyACSi_tcACmF",
+            "moduleName": "TruvideoSdkImage"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16TruvideoSdkImage0abC12OutputFormatO",
+        "mangledName": "$s16TruvideoSdkImage0abC12OutputFormatO",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvideoSdkImageEditorResult",
+        "printedName": "TruvideoSdkImageEditorResult",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "editedImage",
+            "printedName": "editedImage",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImage?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImage",
+                    "printedName": "UIKit.UIImage",
+                    "usr": "c:objc(cs)UIImage"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16TruvideoSdkImage0abC12EditorResultV06editedC0So7UIImageCSgvp",
+            "mangledName": "$s16TruvideoSdkImage0abC12EditorResultV06editedC0So7UIImageCSgvp",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIImage?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIImage",
+                        "printedName": "UIKit.UIImage",
+                        "usr": "c:objc(cs)UIImage"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16TruvideoSdkImage0abC12EditorResultV06editedC0So7UIImageCSgvg",
+                "mangledName": "$s16TruvideoSdkImage0abC12EditorResultV06editedC0So7UIImageCSgvg",
+                "moduleName": "TruvideoSdkImage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "editedImageURL",
+            "printedName": "editedImageURL",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16TruvideoSdkImage0abC12EditorResultV06editedC3URL10Foundation0G0VSgvp",
+            "mangledName": "$s16TruvideoSdkImage0abC12EditorResultV06editedC3URL10Foundation0G0VSgvp",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16TruvideoSdkImage0abC12EditorResultV06editedC3URL10Foundation0G0VSgvg",
+                "mangledName": "$s16TruvideoSdkImage0abC12EditorResultV06editedC3URL10Foundation0G0VSgvg",
+                "moduleName": "TruvideoSdkImage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16TruvideoSdkImage0abC12EditorResultV",
+        "mangledName": "$s16TruvideoSdkImage0abC12EditorResultV",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVKit",
+        "printedName": "AVKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "shared",
+        "printedName": "shared",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "ImplementationOnly"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvideoSdkImageError",
+        "printedName": "TruvideoSdkImageError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "userNotAuthenticated",
+            "printedName": "userNotAuthenticated",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO20userNotAuthenticatedyA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO20userNotAuthenticatedyA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidFile",
+            "printedName": "invalidFile",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO11invalidFileyA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO11invalidFileyA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "notFoundImage",
+            "printedName": "notFoundImage",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO08notFoundC0yA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO08notFoundC0yA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "invalidCropRange",
+            "printedName": "invalidCropRange",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO16invalidCropRangeyA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO16invalidCropRangeyA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unableToCropImage",
+            "printedName": "unableToCropImage",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO012unableToCropC0yA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO012unableToCropC0yA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unableToCompressImage",
+            "printedName": "unableToCompressImage",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO016unableToCompressC0yA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO016unableToCompressC0yA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unableToResizeImage",
+            "printedName": "unableToResizeImage",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO014unableToResizeC0yA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO014unableToResizeC0yA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "unableToSaveCroppedImage",
+            "printedName": "unableToSaveCroppedImage",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageError.Type) -> TruvideoSdkImage.TruvideoSdkImageError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageError",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                    "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TruvideoSdkImageError",
+                        "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                        "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO019unableToSaveCroppedC0yA2CmF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO019unableToSaveCroppedC0yA2CmF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "RawDocComment"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO9hashValueSivp",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO9hashValueSivp",
+            "moduleName": "TruvideoSdkImage",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16TruvideoSdkImage0abC5ErrorO9hashValueSivg",
+                "mangledName": "$s16TruvideoSdkImage0abC5ErrorO9hashValueSivg",
+                "moduleName": "TruvideoSdkImage",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO4hash4intoys6HasherVz_tF",
+            "moduleName": "TruvideoSdkImage",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageError",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageError",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageError",
+                "usr": "s:16TruvideoSdkImage0abC5ErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16TruvideoSdkImage0abC5ErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s16TruvideoSdkImage0abC5ErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "TruvideoSdkImage",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16TruvideoSdkImage0abC5ErrorO",
+        "mangledName": "$s16TruvideoSdkImage0abC5ErrorO",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "shared",
+        "printedName": "shared",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "ImplementationOnly"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
+        "name": "DeveloperToolsSupport",
+        "printedName": "DeveloperToolsSupport",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "View",
+        "printedName": "View",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "presentTruvideoSdkImageEditorView",
+            "printedName": "presentTruvideoSdkImageEditorView(isPresented:preset:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageEditorPreset",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorPreset",
+                "usr": "s:16TruvideoSdkImage0abC12EditorPresetV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageEditorResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageEditorResult",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorResult",
+                    "usr": "s:16TruvideoSdkImage0abC12EditorResultV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:7SwiftUI4ViewP16TruvideoSdkImageE07presentdef6EditorC011isPresented6preset10completionQrAA7BindingVySbG_AD0defH6PresetVyAD0defH6ResultVctF",
+            "mangledName": "$s7SwiftUI4ViewP16TruvideoSdkImageE07presentdef6EditorC011isPresented6preset10completionQrAA7BindingVySbG_AD0defH6PresetVyAD0defH6ResultVctF",
+            "moduleName": "TruvideoSdkImage",
+            "genericSig": "<τ_0_0 where τ_0_0 : SwiftUI.View>",
+            "sugared_genericSig": "<Self where Self : SwiftUI.View>",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Protocol",
+        "usr": "s:7SwiftUI4ViewP",
+        "mangledName": "$s7SwiftUI4ViewP",
+        "moduleName": "SwiftUI",
+        "genericSig": "<τ_0_0.Body : SwiftUI.View>",
+        "sugared_genericSig": "<Self.Body : SwiftUI.View>",
+        "intro_Macosx": "10.15",
+        "intro_iOS": "13.0",
+        "intro_tvOS": "13.0",
+        "intro_watchOS": "6.0",
+        "declAttributes": [
+          "TypeEraser",
+          "Available",
+          "Available",
+          "Available",
+          "Available"
+        ],
+        "isExternal": true
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UIViewController",
+        "printedName": "UIViewController",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "presentTruvideoSdkImageEditorView",
+            "printedName": "presentTruvideoSdkImageEditorView(preset:onComplete:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoSdkImageEditorPreset",
+                "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorPreset",
+                "usr": "s:16TruvideoSdkImage0abC12EditorPresetV"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(TruvideoSdkImage.TruvideoSdkImageEditorResult) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoSdkImageEditorResult",
+                    "printedName": "TruvideoSdkImage.TruvideoSdkImageEditorResult",
+                    "usr": "s:16TruvideoSdkImage0abC12EditorResultV"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:So16UIViewControllerC16TruvideoSdkImageE07presentcdE10EditorView6preset10onCompleteyAC0cdeG6PresetV_yAC0cdeG6ResultVctF",
+            "mangledName": "$sSo16UIViewControllerC16TruvideoSdkImageE07presentcdE10EditorView6preset10onCompleteyAC0cdeG6PresetV_yAC0cdeG6ResultVctF",
+            "moduleName": "TruvideoSdkImage",
+            "declAttributes": [
+              "Custom",
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)UIViewController",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "2.0",
+        "objc_name": "UIViewController",
+        "declAttributes": [
+          "Available",
+          "ObjC",
+          "NonSendable",
+          "Custom",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)UIResponder",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 6522,
+      "length": 16,
+      "value": "\"Portrait Image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 6609,
+      "length": 22,
+      "value": "\"Could not load image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 6697,
+      "length": 23,
+      "value": "\"Return cropped image.\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 6740,
+      "length": 17,
+      "value": "\"Landscape Image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6869,
+      "length": 3,
+      "value": "-90"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 6914,
+      "length": 22,
+      "value": "\"Could not load image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperView.swift",
+      "kind": "StringLiteral",
+      "offset": 7005,
+      "length": 23,
+      "value": "\"Return cropped image.\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Error\/ErrorView.swift",
+      "kind": "StringLiteral",
+      "offset": 1254,
+      "length": 17,
+      "value": "\"Unauthenticated\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Error\/ErrorView.swift",
+      "kind": "StringLiteral",
+      "offset": 1323,
+      "length": 26,
+      "value": "\"Return - Unauthenticated\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Error\/ErrorView.swift",
+      "kind": "StringLiteral",
+      "offset": 1369,
+      "length": 18,
+      "value": "\"Image not loaded\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Error\/ErrorView.swift",
+      "kind": "StringLiteral",
+      "offset": 1437,
+      "length": 27,
+      "value": "\"Return - Image not loaded\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/FiltersView.swift",
+      "kind": "StringLiteral",
+      "offset": 2450,
+      "length": 19,
+      "value": "\"Could not preview\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/FiltersView.swift",
+      "kind": "StringLiteral",
+      "offset": 2540,
+      "length": 16,
+      "value": "\"Apply filters!\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 464,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 711,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 235,
+      "length": 31,
+      "value": "\"com.truvideo.TruvideoSdkImage\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 313,
+      "length": 7,
+      "value": "\"xmark\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 367,
+      "length": 6,
+      "value": "\"crop\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 422,
+      "length": 13,
+      "value": "\"pencil.line\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 485,
+      "length": 35,
+      "value": "\"line.3.horizontal.decrease.circle\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 569,
+      "length": 18,
+      "value": "\"square.resize.up\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 622,
+      "length": 6,
+      "value": "\"flip\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 708,
+      "length": 8,
+      "value": "\"rotate\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 806,
+      "length": 22,
+      "value": "\"arrow.uturn.backward\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 875,
+      "length": 16,
+      "value": "\"arrow.backward\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 938,
+      "length": 8,
+      "value": "\"pencil\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 993,
+      "length": 16,
+      "value": "\"textformat.alt\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 1056,
+      "length": 32,
+      "value": "\"squareshape.dotted.squareshape\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 1138,
+      "length": 12,
+      "value": "\"chevron.up\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandImage.swift",
+      "kind": "StringLiteral",
+      "offset": 1202,
+      "length": 14,
+      "value": "\"chevron.down\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/FiltersManager.swift",
+      "kind": "FloatLiteral",
+      "offset": 6780,
+      "length": 3,
+      "value": "0.1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 734,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 776,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 838,
+      "length": 3,
+      "value": "-90"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/DrawingView.swift",
+      "kind": "StringLiteral",
+      "offset": 1429,
+      "length": 22,
+      "value": "\"Could not load imaga\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3889,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3900,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3944,
+      "length": 2,
+      "value": "41"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/ChooseIntensityLevelView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3988,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "@__swiftmacro_16TruvideoSdkImage33_4F79335800F79184B18FF0C9DB0397A1Ll7PreviewfMf0_.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1179,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "@__swiftmacro_16TruvideoSdkImage33_4F79335800F79184B18FF0C9DB0397A1Ll7PreviewfMf0_.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1190,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "@__swiftmacro_16TruvideoSdkImage33_4F79335800F79184B18FF0C9DB0397A1Ll7PreviewfMf0_.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1242,
+      "length": 2,
+      "value": "41"
+    },
+    {
+      "filePath": "@__swiftmacro_16TruvideoSdkImage33_4F79335800F79184B18FF0C9DB0397A1Ll7PreviewfMf0_.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1294,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/CI.swift",
+      "kind": "StringLiteral",
+      "offset": 151,
+      "length": 6,
+      "value": "\"PROD\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/TruvideoSdkImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 439,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/TruvideoSdkImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 812,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/ImageEditorView.swift",
+      "kind": "StringLiteral",
+      "offset": 3970,
+      "length": 22,
+      "value": "\"Could not load image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/ImageEditorView.swift",
+      "kind": "StringLiteral",
+      "offset": 4062,
+      "length": 14,
+      "value": "\"Return image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 220,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 232,
+      "length": 6,
+      "value": "0.7569"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 246,
+      "length": 6,
+      "value": "0.0275"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 329,
+      "length": 6,
+      "value": "0.3804"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 344,
+      "length": 6,
+      "value": "0.3804"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Resources\/BrandColor.swift",
+      "kind": "FloatLiteral",
+      "offset": 358,
+      "length": 6,
+      "value": "0.3804"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/AdjustImageViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 483,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/AdjustImageViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 527,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasView.swift",
+      "kind": "StringLiteral",
+      "offset": 5807,
+      "length": 22,
+      "value": "\"Could not load image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasView.swift",
+      "kind": "StringLiteral",
+      "offset": 5894,
+      "length": 17,
+      "value": "\"Merge drawings!\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/ImageCropper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 655,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/ImageCropper.swift",
+      "kind": "BooleanLiteral",
+      "offset": 693,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImageView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 300,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImageView.swift",
+      "kind": "StringLiteral",
+      "offset": 2700,
+      "length": 8,
+      "value": "\"pencil\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImageView.swift",
+      "kind": "StringLiteral",
+      "offset": 2756,
+      "length": 8,
+      "value": "\"pencil\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImageView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2802,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImageView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2815,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/CircularButton.swift",
+      "kind": "StringLiteral",
+      "offset": 708,
+      "length": 7,
+      "value": "\"xmark\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/CircularButton.swift",
+      "kind": "StringLiteral",
+      "offset": 771,
+      "length": 9,
+      "value": "\"Testing\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/TransformView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 556,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/TransformView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5077,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/AdjustImageView.swift",
+      "kind": "StringLiteral",
+      "offset": 2432,
+      "length": 19,
+      "value": "\"Could not preview\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/AdjustImageView.swift",
+      "kind": "StringLiteral",
+      "offset": 2526,
+      "length": 19,
+      "value": "\"Apply adjustment!\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1916,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 1836,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2239,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 2159,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2400,
+      "length": 2,
+      "value": "80"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2737,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2840,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2888,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2935,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2980,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4920,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5649,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6381,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Cropper\/CropperViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 6770,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 362,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 396,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 449,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 460,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 493,
+      "length": 2,
+      "value": "41"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 530,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 569,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/ChooseIntensityViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 816,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/RectangleButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 697,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/RectangleButton.swift",
+      "kind": "StringLiteral",
+      "offset": 1306,
+      "length": 8,
+      "value": "\"cancel\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/RectangleButton.swift",
+      "kind": "StringLiteral",
+      "offset": 1336,
+      "length": 9,
+      "value": "\"Testing\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/RectangleButton.swift",
+      "kind": "StringLiteral",
+      "offset": 1394,
+      "length": 6,
+      "value": "\"save\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/RectangleButton.swift",
+      "kind": "StringLiteral",
+      "offset": 1422,
+      "length": 9,
+      "value": "\"Testing\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/FiltersViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 622,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/FiltersViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 666,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 195,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 237,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 277,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 319,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 364,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 464,
+      "length": 3,
+      "value": "5.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 511,
+      "length": 4,
+      "value": "50.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 585,
+      "length": 3,
+      "value": "300"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/TextImageViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 598,
+      "length": 2,
+      "value": "50"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "FloatLiteral",
+      "offset": 3941,
+      "length": 4,
+      "value": "50.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5214,
+      "length": 3,
+      "value": "-90"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5255,
+      "length": 4,
+      "value": "-360"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5288,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "Array",
+      "offset": 5854,
+      "length": 312,
+      "value": "[\"pencil.circle.fill\", \"square.and.pencil.circle\", \"sleep.circle\", \"snowflake.circle\", \"tropicalstorm.circle\", \"circle.dotted.circle.fill\", \"pencil.circle.fill\", \"square.and.pencil.circle\", \"sleep.circle\", \"snowflake.circle\"]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6186,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6190,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6340,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "StringLiteral",
+      "offset": 6344,
+      "length": 10,
+      "value": "\"Original\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "StringLiteral",
+      "offset": 6357,
+      "length": 18,
+      "value": "\"Filter #\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "StringLiteral",
+      "offset": 6374,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6816,
+      "length": 2,
+      "value": "48"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Adjustment\/SelectAdjustmentView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 6853,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 725,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 772,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 873,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "Array",
+      "offset": 980,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1149,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1201,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/CanvasViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1318,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/ChooseLineWidthView.swift",
+      "kind": "FloatLiteral",
+      "offset": 335,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/ChooseLineWidthView.swift",
+      "kind": "FloatLiteral",
+      "offset": 379,
+      "length": 4,
+      "value": "20.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/ChooseLineWidthView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1759,
+      "length": 3,
+      "value": "4.0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "StringLiteral",
+      "offset": 4285,
+      "length": 27,
+      "value": "\"Could not load test image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4339,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4343,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4464,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "StringLiteral",
+      "offset": 4468,
+      "length": 10,
+      "value": "\"Original\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "StringLiteral",
+      "offset": 4481,
+      "length": 18,
+      "value": "\"Filter #\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterView.swift",
+      "kind": "StringLiteral",
+      "offset": 4498,
+      "length": 1,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Helpers\/View+Conditionals.swift",
+      "kind": "BooleanLiteral",
+      "offset": 912,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Helpers\/View+Conditionals.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1259,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Common\/ResponsiveImage.swift",
+      "kind": "StringLiteral",
+      "offset": 1056,
+      "length": 22,
+      "value": "\"Could not load image\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 929,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImage.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1116,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1341,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Line Image\/LineImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1378,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Logger\/ImageLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 316,
+      "length": 8,
+      "value": "\"0.0.01\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Canvas\/Text Image\/BrandTextField.swift",
+      "kind": "StringLiteral",
+      "offset": 1203,
+      "length": 11,
+      "value": "\"TruvideoSdkImage.Coordinator\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 455,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 639,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 725,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/Filters\/SelectFilterViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 767,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/TruvideoSdkImageEditorView.swift",
+      "kind": "StringLiteral",
+      "offset": 2922,
+      "length": 10,
+      "value": "\"IMG_4438\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/TruvideoSdkImageEditorView.swift",
+      "kind": "StringLiteral",
+      "offset": 2942,
+      "length": 5,
+      "value": "\"png\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/TruvideoSdkImage\/Editor\/TruvideoSdkImageEditorView.swift",
+      "kind": "StringLiteral",
+      "offset": 3028,
+      "length": 9,
+      "value": "\"Problem\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/derivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/TruvideoSdkImage\/IntermediateBuildFilesPath\/TruvideoSdkImage.build\/Release-iphoneos\/TruvideoSdkImage.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 729,
+      "length": 10,
+      "value": "\"IMG_4438\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/derivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/TruvideoSdkImage\/IntermediateBuildFilesPath\/TruvideoSdkImage.build\/Release-iphoneos\/TruvideoSdkImage.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 857,
+      "length": 6,
+      "value": "\"flip\""
+    },
+    {
+      "filePath": "\/Users\/vagrant\/git\/derivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/TruvideoSdkImage\/IntermediateBuildFilesPath\/TruvideoSdkImage.build\/Release-iphoneos\/TruvideoSdkImage.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 985,
+      "length": 8,
+      "value": "\"rotate\""
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TruvideoImage",
+    "printedName": "TruvideoImage",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TruvideoImage"
+      },
+      {
+        "kind": "Import",
+        "name": "TruvideoSdkImage",
+        "printedName": "TruvideoSdkImage",
+        "declKind": "Import",
+        "moduleName": "TruvideoImage"
+      },
+      {
+        "kind": "Import",
+        "name": "CommonCrypto",
+        "printedName": "CommonCrypto",
+        "declKind": "Import",
+        "moduleName": "TruvideoImage"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TruvideoImage"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TruvideoImageSdk",
+        "printedName": "TruvideoImageSdk",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoImageSdk",
+                "printedName": "TruvideoImage.TruvideoImageSdk",
+                "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk(cpy)shared",
+            "mangledName": "$s13TruvideoImage0aB3SdkC6sharedACvpZ",
+            "moduleName": "TruvideoImage",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TruvideoImageSdk",
+                    "printedName": "TruvideoImage.TruvideoImageSdk",
+                    "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk(cm)shared",
+                "mangledName": "$s13TruvideoImage0aB3SdkC6sharedACvgZ",
+                "moduleName": "TruvideoImage",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TruvideoImageSdk",
+                "printedName": "TruvideoImage.TruvideoImageSdk",
+                "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk(im)init",
+            "mangledName": "$s13TruvideoImage0aB3SdkCACycfc",
+            "moduleName": "TruvideoImage",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@TruvideoImage@objc(cs)TruvideoImageSdk",
+        "mangledName": "$s13TruvideoImage0aB3SdkC",
+        "moduleName": "TruvideoImage",
+        "declAttributes": [
+          "AccessControl",
+          "Final",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/apple\/Downloads\/truvideo-sdk-image-net-master\/TruvideoImage\/TruvideoImage\/TruvideoImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1092,
+      "length": 2,
+      "value": "-1"
+    }
+  ]
+}
