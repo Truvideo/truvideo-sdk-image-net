@@ -364,8 +364,8 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Truvideo/truvideo-sdk-ios-image.git";
 			requirement = {
-				kind = exactVersion;
-				version = 76.2.1;
+				kind = upToNextMajorVersion;
+				minimumVersion = 78.1.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

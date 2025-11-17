@@ -202,9 +202,9 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/apple\/Downloads\/truvideo-sdk-image-net-master\/TruvideoImage\/TruvideoImage\/TruvideoImage.swift",
+      "filePath": "\/Users\/apple\/Documents\/TruVideo\/UpdateiOSSDK\/TruVideoSampleIOSApp\/iOS\/TruvideoImage\/TruvideoImage\/TruvideoImage.swift",
       "kind": "IntegerLiteral",
-      "offset": 1092,
+      "offset": 1172,
       "length": 2,
       "value": "-1"
     }

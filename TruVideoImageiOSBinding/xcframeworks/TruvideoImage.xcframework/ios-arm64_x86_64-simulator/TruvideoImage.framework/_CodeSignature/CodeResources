@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		dLKjqAbqTEU41P5Zm5cTeYrGaoA=
+		T6ifdZP/ytXeAt/d7Idly4HCfY0=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		3YX+mFw03ElN9Fda9BdP1LxTk7g=
+		85OkR8Uord2HS4Q7RA0SbOb1Quw=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		4LYoJ8L2MUVkzY1JjVs+f3aveCQ=
+		6+kCX9KWyibtTMjMmyYWht0vYsM=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		3YX+mFw03ElN9Fda9BdP1LxTk7g=
+		85OkR8Uord2HS4Q7RA0SbOb1Quw=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		SNYmlHbHg6e0NLkNZqYtgLiFj5g=
+		8347MC1NZYV7edRk1/qN1LOrzzE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vl9OubuXjgtdah2kNZzhDAaa49+pL/ajvXwHZ93UtlM=
+			liAwt124YbiTMCWMLAMGXKZt4/oEFPD+d0DXlBXs6Jo=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M+RQcqCJHLkNrIXskwAIbXQ08wxe29AiyjbhBddyJZk=
+			ZHAyyjMlvn34BJXwjwtNnFONvMsGIptnqlCZ5IFYQaU=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vl9OubuXjgtdah2kNZzhDAaa49+pL/ajvXwHZ93UtlM=
+			liAwt124YbiTMCWMLAMGXKZt4/oEFPD+d0DXlBXs6Jo=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			v3ZkZ9fLbYSkgMz463+/7Dl3OsrSHhnZ2oemRFz1/Og=
+			mTNI0NjNz421fTH5f6wo9vWJHVv2Rdj08+JLjjI3E9I=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

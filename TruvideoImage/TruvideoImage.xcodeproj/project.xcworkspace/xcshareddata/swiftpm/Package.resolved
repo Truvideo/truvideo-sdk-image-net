@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Truvideo/truvideo-sdk-ios-image.git",
       "state" : {
-        "revision" : "6227347baf81ef6d350e661311f7de89d42c9dd3",
-        "version" : "76.2.1"
+        "revision" : "c2a9a151ddf71e67616ebff7c359b2dec6ab391d",
+        "version" : "78.1.2"
       }
     }
   ],

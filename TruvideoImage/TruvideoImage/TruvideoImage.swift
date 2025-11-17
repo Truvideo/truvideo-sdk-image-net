@@ -13,7 +13,7 @@ final public class TruvideoImageSdk: NSObject {
     func editImage(inputUrl: URL ,outputUrl: URL,viewController: UIViewController,completion: @escaping (_ result: URL?, _ error: Error?) -> Void){
         
         let configuration = TruvideoSdkImageEditorPreset( imageURL: inputUrl,
-        outputURL: inputUrl
+                                                          output: .files(fileName: inputUrl.absoluteString)
         )
         viewController.presentTruvideoSdkImageEditorView( preset: configuration,
         onComplete: { result in
