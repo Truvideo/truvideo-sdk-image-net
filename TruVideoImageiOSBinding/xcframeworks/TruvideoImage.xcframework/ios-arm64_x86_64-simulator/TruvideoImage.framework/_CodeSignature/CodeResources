@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/TruvideoImage-Swift.h</key>
 		<data>
-		cqk6kDMQ57PzwAYjl19IMTD0KfQ=
+		cIAaMUBT3B+trA0odOT+2tnwaBE=
 		</data>
 		<key>Headers/TruvideoImage.h</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		T6ifdZP/ytXeAt/d7Idly4HCfY0=
+		JIHW31qw4/PGu9Ij7U6LOUFBdh4=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		85OkR8Uord2HS4Q7RA0SbOb1Quw=
+		osdxnd9IKwNV+muspFIxw6HgxQQ=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Y+y+UTxSBA/LPsJpwGuCnLf1XhI=
+		773aCfsIxVGUOTrYTobqldcAzwA=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		4xHC24bWxWGGgbZ0vOF/JuglNDo=
+		2Ol+u9AjA7uUh7rUXf6t6qhMlow=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Y+y+UTxSBA/LPsJpwGuCnLf1XhI=
+		773aCfsIxVGUOTrYTobqldcAzwA=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6+kCX9KWyibtTMjMmyYWht0vYsM=
+		16ZCJOhDadG+xxJtleK9yRXcUdw=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		85OkR8Uord2HS4Q7RA0SbOb1Quw=
+		osdxnd9IKwNV+muspFIxw6HgxQQ=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		MUkep401PrfJizP1x7NnuAey0EM=
+		XY2xwbMU/qdDVVGCJQq1VLSrI30=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		hHSaNC0P7q2eth3pg20MqCxTuzM=
+		nykT5B3Qlrv/suA3NeZOQQE7gLo=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		MUkep401PrfJizP1x7NnuAey0EM=
+		XY2xwbMU/qdDVVGCJQq1VLSrI30=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		8347MC1NZYV7edRk1/qN1LOrzzE=
+		NREUcZ0rtJfcct6rJY9/eDLvfcs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			olLGVL4RJYdCOVZVqq0+tX+Mw8lCGdVdQislDhhZE20=
+			jilXH4EcynwCJ8ToVbprpeTcaDI46GTZlrvSDEkXKVI=
 			</data>
 		</dict>
 		<key>Headers/TruvideoImage.h</key>
@@ -81,70 +81,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			liAwt124YbiTMCWMLAMGXKZt4/oEFPD+d0DXlBXs6Jo=
+			NjnE/o83TjI2PeFY6iyYpWUodg+Nj5Iw5zVuidTbgME=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hG5+mHE5ftBsReIv4FyGePAHtH5AAeKecH/LwkcIklE=
+			negon3Yld0b+rLu+8mP+YHdZZi8Ra2s1MQ+I0HjQpj8=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AYdmDQCeQ6cu5qbzqF0yrL0/XEytIxGeL6GnW2sC4a8=
+			yY61Iujdt+1lqyie02zQR0h+ZY9uhRfVQ+Pbtn2cf8c=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hG5+mHE5ftBsReIv4FyGePAHtH5AAeKecH/LwkcIklE=
+			negon3Yld0b+rLu+8mP+YHdZZi8Ra2s1MQ+I0HjQpj8=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZHAyyjMlvn34BJXwjwtNnFONvMsGIptnqlCZ5IFYQaU=
+			K7Mv7kK1p4iGw8EIzAfSEqC59jA68QZRfDrm6B0UA6A=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			liAwt124YbiTMCWMLAMGXKZt4/oEFPD+d0DXlBXs6Jo=
+			NjnE/o83TjI2PeFY6iyYpWUodg+Nj5Iw5zVuidTbgME=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dNXgdLslp+GcOriq+IigcHRIOJBzFcQXPTF39oQeTIY=
+			sRpIZ3ORcupRPou9z3Z9D2PIYObNWo7y7/jjl2Ckg+o=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KdCQ8pHNch5AkADm9CRQfljV8Vq8jdh9+dRTdAZmkn0=
+			BQmxI0S2eBZ6eQ6VN9wP/TjtkjsNuQgobh0YTxxwn3I=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dNXgdLslp+GcOriq+IigcHRIOJBzFcQXPTF39oQeTIY=
+			sRpIZ3ORcupRPou9z3Z9D2PIYObNWo7y7/jjl2Ckg+o=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mTNI0NjNz421fTH5f6wo9vWJHVv2Rdj08+JLjjI3E9I=
+			wPbocgaZBHNynPeGllNW0THQfDuhfrGVjGPlaF4q89k=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
