@@ -5,6 +5,7 @@ import AVKit
 import Combine
 import DeveloperToolsSupport
 import Foundation
+import ImageIO
 import Metal
 import MetalKit
 import Swift

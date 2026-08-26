@@ -3074,6 +3074,13 @@
       },
       {
         "kind": "Import",
+        "name": "ImageIO",
+        "printedName": "ImageIO",
+        "declKind": "Import",
+        "moduleName": "TruvideoSdkImage"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -4445,14 +4452,21 @@
     {
       "filePath": "\/Users\/runner\/work\/truvideo-ios-sdk\/truvideo-ios-sdk\/Libraries\/Plugins\/External\/Image\/Sources\/Editor\/TruvideoSdkImageEditorPreset.swift",
       "kind": "IntegerLiteral",
-      "offset": 1341,
+      "offset": 444,
+      "length": 4,
+      "value": "4096"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/truvideo-ios-sdk\/truvideo-ios-sdk\/Libraries\/Plugins\/External\/Image\/Sources\/Editor\/TruvideoSdkImageEditorPreset.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1828,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/runner\/work\/truvideo-ios-sdk\/truvideo-ios-sdk\/Libraries\/Plugins\/External\/Image\/Sources\/Editor\/TruvideoSdkImageEditorPreset.swift",
       "kind": "IntegerLiteral",
-      "offset": 2213,
+      "offset": 2695,
       "length": 3,
       "value": "100"
     },

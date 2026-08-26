@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		fZU36yVVIyhczgYm0cQiUV3zKJE=
+		A9+a/SPkT5GeUuiGubMq7YSJHHk=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		jKZa7Wdzk9ZTmGc4/RMLGPSlSiw=
+		EzzCwrUrzOzisM4QM6E4ukoz2gM=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		fZU36yVVIyhczgYm0cQiUV3zKJE=
+		A9+a/SPkT5GeUuiGubMq7YSJHHk=
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		rFXVFELkozpNFI0SHJO4fnZLppo=
+		t0Iy6HQrUC6RLmKWZyZMObM8eKg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -81,7 +81,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Br6Eb4UnJboWIoHXcFKd75dvPJRsMFuYkyKvjU0n8dA=
+			OMDGXV1mzSAEjznYwy4Acq2RdYN6Wj9BKBuzIcmKJUo=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -109,14 +109,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			M0gdey3ab4r2NymjDWJiZoGpcbDmelSHqfxHA0T1hjA=
+			CiHshaF9Yy38dhx3roybZGClfgap0WIwcU1o9WXzE1E=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Br6Eb4UnJboWIoHXcFKd75dvPJRsMFuYkyKvjU0n8dA=
+			OMDGXV1mzSAEjznYwy4Acq2RdYN6Wj9BKBuzIcmKJUo=
 			</data>
 		</dict>
 		<key>Modules/TruvideoImage.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -144,7 +144,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dXB4mxaz4Trd6qqB22PGwfPpYz7kpFtO6e3GDuz+ke0=
+			FNAExi/3ClNviycImgwVoK6dpgv4Em080viAZc3ayTg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

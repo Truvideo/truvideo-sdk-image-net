@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		18C46AAA2FB5F34700A3FA7B /* TruvideoSdk in Frameworks */ = {isa = PBXBuildFile; productRef = 18C46AA92FB5F34700A3FA7B /* TruvideoSdk */; };
-		18C46AAC2FB5F34700A3FA7B /* TruvideoSdkImage in Frameworks */ = {isa = PBXBuildFile; productRef = 18C46AAB2FB5F34700A3FA7B /* TruvideoSdkImage */; };
+		1842C19730173918009BB166 /* TruvideoSdk in Frameworks */ = {isa = PBXBuildFile; productRef = 1842C19630173918009BB166 /* TruvideoSdk */; };
+		1842C19930173918009BB166 /* TruvideoSdkImage in Frameworks */ = {isa = PBXBuildFile; productRef = 1842C19830173918009BB166 /* TruvideoSdkImage */; };
 		F52CBD3B2C91E2A90061DF99 /* TruvideoImage.h in Headers */ = {isa = PBXBuildFile; fileRef = F52CBD3A2C91E2A90061DF99 /* TruvideoImage.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		F52CBD4B2C91E3F60061DF99 /* TruvideoImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F52CBD4A2C91E3F60061DF99 /* TruvideoImage.swift */; };
 /* End PBXBuildFile section */
@@ -24,8 +24,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				18C46AAA2FB5F34700A3FA7B /* TruvideoSdk in Frameworks */,
-				18C46AAC2FB5F34700A3FA7B /* TruvideoSdkImage in Frameworks */,
+				1842C19730173918009BB166 /* TruvideoSdk in Frameworks */,
+				1842C19930173918009BB166 /* TruvideoSdkImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -86,8 +86,8 @@
 			);
 			name = TruvideoImage;
 			packageProductDependencies = (
-				18C46AA92FB5F34700A3FA7B /* TruvideoSdk */,
-				18C46AAB2FB5F34700A3FA7B /* TruvideoSdkImage */,
+				1842C19630173918009BB166 /* TruvideoSdk */,
+				1842C19830173918009BB166 /* TruvideoSdkImage */,
 			);
 			productName = TruvideoCore;
 			productReference = F52CBD372C91E2A90061DF99 /* TruvideoImage.framework */;
@@ -118,7 +118,7 @@
 			);
 			mainGroup = F52CBD2D2C91E2A90061DF99;
 			packageReferences = (
-				18C46AA82FB5F34700A3FA7B /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */,
+				1842C19530173918009BB166 /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */,
 			);
 			productRefGroup = F52CBD382C91E2A90061DF99 /* Products */;
 			projectDirPath = "";
@@ -363,25 +363,25 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		18C46AA82FB5F34700A3FA7B /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */ = {
+		1842C19530173918009BB166 /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Truvideo/truvideo-sdk-ios-core.git";
 			requirement = {
 				kind = exactVersion;
-				version = 1.0.1;
+				version = 1.0.5;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		18C46AA92FB5F34700A3FA7B /* TruvideoSdk */ = {
+		1842C19630173918009BB166 /* TruvideoSdk */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 18C46AA82FB5F34700A3FA7B /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */;
+			package = 1842C19530173918009BB166 /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */;
 			productName = TruvideoSdk;
 		};
-		18C46AAB2FB5F34700A3FA7B /* TruvideoSdkImage */ = {
+		1842C19830173918009BB166 /* TruvideoSdkImage */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 18C46AA82FB5F34700A3FA7B /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */;
+			package = 1842C19530173918009BB166 /* XCRemoteSwiftPackageReference "truvideo-sdk-ios-core" */;
 			productName = TruvideoSdkImage;
 		};
 /* End XCSwiftPackageProductDependency section */
